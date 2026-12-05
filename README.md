@@ -1,6 +1,6 @@
 # Hi, I'm Arvin
 
-I'm an AI engineer in Munich, at KIT and the GO FAIR Foundation. I build LLM applications end to end, from the model pipeline and its evaluation to the web app and the deployment.
+I'm an AI engineer in Munich, at KIT. I build LLM applications end to end, from the model pipeline and its evaluation to the web app and the deployment.
 
 **What I do:** LLM pipelines, evaluation and benchmarking, full-stack web apps, knowledge graphs
 
